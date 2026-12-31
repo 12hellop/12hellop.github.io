@@ -1,4 +1,4 @@
 User-agent: *
-Disallow:
+Allow: /
 
-Sitemap: https://huishoujia.pages.dev/sitemap-index.xml
+Sitemap: https://12hellop.github.io/sitemap-index.xml
